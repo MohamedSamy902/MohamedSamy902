@@ -1,7 +1,3 @@
-## Hi there 👋
-
-<!--
-**MohamedSamy902/MohamedSamy902** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 # Mohamed Samy
 
