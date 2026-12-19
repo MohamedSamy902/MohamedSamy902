@@ -1,7 +1,7 @@
 
 # Mohamed Samy
 
-**Senior Laravel Backend Developer** | 5+ Years | Multi-Tenant SaaS · Healthcare Systems · API Integrations
+**Senior Laravel Backend Developer** | 7+ Years | Multi-Tenant SaaS · Healthcare Systems · API Integrations
 
 I build scalable backend systems for SaaS products targeting the Egyptian and Gulf markets — from multi-tenant architectures to complex domain logic like clinic management, financial ledgers, and third-party API integrations (TikTok Ads, Snapchat Marketing API).
 
@@ -21,7 +21,7 @@ I also maintain open-source Laravel packages and have hands-on hardware repair e
 
 ### 📦 Featured project
 
-**[advanced-file-upload](https://github.com/MohamedSamy902/uplade-file-chunk)** — A Laravel package for file uploads with chunked uploads, S3/GCS support, image processing, thumbnails, and a quota system. Published on [Packagist](https://packagist.org/packages/mohamedsamy902/advanced-file-upload), fully tested.
+**[advanced-file-upload](https://github.com/MohamedSamy902/upload-file-chunk)** — A Laravel package for file uploads with chunked uploads, S3/GCS support, image processing, thumbnails, and a quota system. Published on [Packagist](https://packagist.org/packages/mohamedsamy902/advanced-file-upload), fully tested.
 
 ---
 
@@ -37,4 +37,12 @@ I also maintain open-source Laravel packages and have hands-on hardware repair e
 ### 📫 Reach me
 
 [LinkedIn](https://www.linkedin.com/in/mohamedsamy902/) · Egypt
+
+---
+
+### 🏢 Golden Code
+I build client projects with **[Golden Code](https://goldencodee.com/en?utm_source=github&utm_medium=profile&utm_campaign=directory-setup)**, a Cairo-based software team that builds websites, online stores, mobile apps and custom integrations for businesses in Egypt and Saudi Arabia.
+- Services: https://goldencodee.com/en/services
+- Portfolio: https://goldencodee.com/en/portfolio
+- Contact: https://goldencodee.com/en/contact
 
